@@ -1,5 +1,8 @@
 # Qyrenith
 
+[![PyPI](https://img.shields.io/pypi/v/qyrenith.svg)](https://pypi.org/project/qyrenith/)
+[![Python versions](https://img.shields.io/pypi/pyversions/qyrenith.svg)](https://pypi.org/project/qyrenith/)
+
 **Deterministic verification, safety, and orchestration for Non-AI and AI-assisted software development.**
 
 Minecraft is the first flagship domain. Qyrenith is designed to extend to game modding and ordinary software projects through domain adapters, providers, workers, and language/build integrations.
@@ -175,20 +178,29 @@ After reviewing every command, add `--execute` to run them. Commands run with th
 
 ## Install
 
-Two equivalent ways:
+From PyPI:
 
 ```bash
-# Primary: copy the single control file into the project root
-cp /path/to/qyrenith.py /path/to/your-project/
+pip install qyrenith
 ```
 
+Or install the source repository as a Python project:
+
 ```bash
-# Alternative: install the repository as a Python project
 pip install /path/to/qyrenith
 ```
 
-Both give you the same `qyrenith` console command. No runtime dependencies are required
-either way; Python 3.8 or newer is the only prerequisite.
+For a manual source copy, preserve the package layout:
+
+```bash
+cp /path/to/qyrenith.py /path/to/your-project/
+cp -R /path/to/qyrenith_engine /path/to/your-project/
+```
+
+A core-only copy of `qyrenith.py` can still run the original control-plane commands, but the
+1.1.0 engineering-analysis commands require the adjacent `qyrenith_engine/` package.
+The full install paths above provide the complete command surface. No third-party runtime
+dependencies are required; the supported Python baseline is 3.11 or newer.
 
 ## Quick start
 
@@ -239,36 +251,64 @@ The agent cannot declare project SUCCESS. Only the build, validation, Reality Ma
 
 ## Useful commands
 
-```text
-skills       discover/rank installed skills
-external-check inspect a separate project read-only; no Qyrenith files or state required in target
-external-verify run explicitly supplied checks in an external project; execution requires --execute
-verify       generic project verification; reports NOT_AVAILABLE when no adapter exists
-inspect      read-only project state summary
-audit        read-only audit + Reality Map
-reality      refresh Reality Map
-plan         create a verified stepwise plan
-port         begin managed migration
-continue     execute build/validation/commit for current handoff
-build        canonical build + mandatory validation
-status       inspect state
-report       show final report
-explain      explain a blocker or workflow rule with reason/evidence/next action
-dry-run      plan a migration without changing files or Git state
-compatibility show the evidence-backed migration compatibility matrix
-replay       verify that a recorded plan remains deterministic/replayable
-rollback     explicit Git revert of the latest recorded Doctor commit
-doctor       environment/self diagnostics
-self-test    full test suite + built-in security tests
-benchmark    run public structural benchmark fixtures and enforce their declared regression contracts
-worker-run  run one explicitly declared external worker without granting Doctor SUCCESS authority
-security-test security regression tests
-security-review explicitly approve one reviewed security finding
-recovery-test transaction/recovery regression tests
-graph        show the evidence-backed version graph
-adapters     discover worker/skill adapters
-evidence     inspect the evidence ledger
-```
+The main command surface, grouped by purpose. Run `python qyrenith.py --help` for the complete command list.
+
+### Orientation and diagnostics
+
+| Command | Description |
+|---|---|
+| `doctor` | Environment/self diagnostics |
+| `inspect` | Read-only project state summary |
+| `audit` | Read-only audit + Reality Map |
+| `reality` | Refresh Reality Map |
+| `status` | Inspect state |
+| `report` | Show final report |
+| `explain` | Explain a blocker or workflow rule with reason/evidence/next action |
+
+### Verification and external checks
+
+| Command | Description |
+|---|---|
+| `verify` | Generic project verification; reports NOT_AVAILABLE when no adapter exists |
+| `external-check` | Inspect a separate project read-only; no Qyrenith files or state required in target |
+| `external-verify` | Run explicitly supplied checks in an external project; execution requires --execute |
+| `source-analysis` | Static Python syntax, import-reference, and symbol inventory without importing project code |
+| `impact` | Static direct/transitive Python import impact hints for changed files |
+| `boundary-check` | Read-only filesystem boundary inspection |
+| `bounded-check` | Explicit shell-free, bounded process invocation; not an OS sandbox |
+
+### Planning and managed migration
+
+| Command | Description |
+|---|---|
+| `plan` | Create a verified stepwise plan |
+| `dry-run` | Plan a migration without changing files or Git state |
+| `compatibility` | Show the evidence-backed migration compatibility matrix |
+| `replay` | Verify that a recorded plan remains deterministic/replayable |
+| `port` | Begin managed migration |
+| `continue` | Execute build/validation/commit for current handoff |
+| `build` | Canonical build + mandatory validation |
+| `rollback` | Explicit Git revert of the latest recorded Doctor commit |
+
+### Evidence, skills, and workers
+
+| Command | Description |
+|---|---|
+| `graph` | Show the evidence-backed version graph |
+| `evidence` | Inspect the evidence ledger |
+| `skills` | Discover/rank installed skills |
+| `adapters` | Discover worker/skill adapters |
+| `worker-run` | Run one explicitly declared external worker without granting Doctor SUCCESS authority |
+
+### Tests, security, and recovery
+
+| Command | Description |
+|---|---|
+| `self-test` | Full test suite + built-in security tests |
+| `benchmark` | Run public structural benchmark fixtures and enforce their declared regression contracts |
+| `security-test` | Security regression tests |
+| `security-review` | Explicitly approve one reviewed security finding |
+| `recovery-test` | Transaction/recovery regression tests |
 
 ## Public-release design
 
@@ -287,6 +327,8 @@ See:
 - `ADAPTERS.md` — worker adapter protocol
 - `EVIDENCE.md` — evidence and claim model
 - `BENCHMARKS.md` — benchmark fixtures and philosophy
+- `ENGINEERING_ANALYSIS.md` — static analysis, change impact, boundary checks, and bounded execution
+- `RELEASING.md` — trusted PyPI publishing and GitHub release procedure
 - `LICENSE` — MIT license
 
 ## Verification surface
