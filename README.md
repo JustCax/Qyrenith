@@ -47,7 +47,7 @@ evidence listed actually runs. Everything else stays registered but unclaimed.
 
 | Domain | Level | Evidence |
 |---|---|---|
-| Minecraft | L5 — production | CI gate, policy engine, recovery tests, adversarial/failure-quality cases, golden migration benchmark. A real Gradle/JAR build remains a mandatory real gate and is never claimed as satisfied offline. |
+| Minecraft | L5 — production | Verification gate, policy engine, recovery tests, adversarial/failure-quality cases, golden migration benchmark. A real Gradle/JAR build remains a mandatory real gate and is never claimed as satisfied offline. |
 | Python | L2 — verified | `python-compile` + `python-unittest` adapters (standard library only), reproducible verification benchmark, failure-detection test. |
 | JavaScript/TypeScript/Node | L2 — verified | `node-tests` adapter (built-in `node --test` runner, no npm required), reproducible verification benchmark, failure-detection test. |
 | Rust | L2 — verified | `rust-check` adapter (`cargo check`, no linker required), reproducible verification benchmark, failure-detection test. |
@@ -328,7 +328,6 @@ See:
 - `EVIDENCE.md` — evidence and claim model
 - `BENCHMARKS.md` — benchmark fixtures and philosophy
 - `ENGINEERING_ANALYSIS.md` — static analysis, change impact, boundary checks, and bounded execution
-- `RELEASING.md` — trusted PyPI publishing and GitHub release procedure
 - `LICENSE` — MIT license
 
 ## Verification surface

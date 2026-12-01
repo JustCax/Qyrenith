@@ -154,7 +154,7 @@ updates — that is correct.
 After the repository becomes public, return to this page and enable, all free:
 
 1. **Secret scanning** and **push protection**.
-2. **Code scanning**: set up CodeQL with default setup for Python.
+2. Automated CodeQL setup is disabled under the no-CI policy.
 3. **Private vulnerability reporting**.
 
 ### Security policy
@@ -163,31 +163,9 @@ Already present: `SECURITY.md`. No action needed.
 
 ---
 
-## Phase 6 — GitHub Actions (CI)
+## Phase 6 - Manual verification
 
-The repository already ships two workflow files:
-
-- `.github/workflows/ci.yml` — syntax check, full self-test, external worker
-  protocol, public audit, doc links, schemas, package hygiene, release package
-  and checksum, example NeoForge build.
-- `.github/workflows/qyrenith-verify.yml` — PR verification gate.
-
-### Install the PR gate
-
-The `qyrenith-verify.yml` file is in the repository. It will run automatically
-on pull requests once pushed. No manual installation needed — just push.
-
-### Verify the workflows run
-
-After pushing, check **Actions** tab for the first run. The `verify` job takes
-several minutes (full self-test + benchmark + example NeoForge build). The
-`example-build` job requires network access to download Gradle dependencies.
-
-### Note on the example-build job
-
-The `example-build` job builds `examples/example-neoforge-mod` with Gradle.
-It requires network access and may fail on first run if the NeoForge CDN is
-unavailable. This is a known limitation, not a code defect.
+Automated CI is prohibited. Run local self-test, benchmark, public-audit, documentation and schema checks. Record all results and limitations. Actual Gradle verification is required for applicable Minecraft migration claims.
 
 ---
 
@@ -199,9 +177,7 @@ Recommended settings for the `main` branch:
 2. Branch name pattern: `main`.
 3. Enable:
    - **Require a pull request before merging** (at least 1 approval)
-   - **Require status checks to pass before merging**
-     - Select: `verify` (from `ci.yml`) and `qyrenith-verify` (from
-       `qyrenith-verify.yml`)
+   - Review recorded local verification evidence before merging.
    - **Require conversation resolution before merging**
    - **Do not allow bypassing the above settings**
 4. Leave "Allow force pushes" and "Allow deletions" disabled.
