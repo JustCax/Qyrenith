@@ -3,6 +3,8 @@
 [![PyPI](https://img.shields.io/pypi/v/qyrenith.svg)](https://pypi.org/project/qyrenith/)
 [![Python versions](https://img.shields.io/pypi/pyversions/qyrenith.svg)](https://pypi.org/project/qyrenith/)
 
+[![PyPI Downloads](https://api.pepy.tech/badge/qyrenith)](https://pepy.tech/projects/qyrenith)
+
 **Deterministic verification, safety, and orchestration for Non-AI and AI-assisted software development.**
 
 Minecraft is the first flagship domain. Qyrenith is designed to extend to game modding and ordinary software projects through domain adapters, providers, workers, and language/build integrations.
