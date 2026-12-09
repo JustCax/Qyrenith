@@ -1,0 +1,1 @@
+Fuzz/property tests: PASS (512 hostile inputs x path/dependency/state/worker/evidence surfaces)

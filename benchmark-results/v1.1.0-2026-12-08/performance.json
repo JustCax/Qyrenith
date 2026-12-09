@@ -1,0 +1,415 @@
+[
+  {
+    "all_pass": true,
+    "command": [
+      "benchmark",
+      "--project",
+      "<SOURCE_ROOT>"
+    ],
+    "file_count": null,
+    "median_peak_rss_mib": 117.7734375,
+    "median_wall_seconds": 1.673489404999998,
+    "name": "builtin",
+    "runs": [
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "builtin-1.json",
+        "peak_rss_kib": 120604,
+        "system_seconds": 0.34,
+        "user_seconds": 2.01,
+        "wall_seconds": 1.673489404999998
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "builtin-2.json",
+        "peak_rss_kib": 120460,
+        "system_seconds": 0.15,
+        "user_seconds": 1.91,
+        "wall_seconds": 1.3235540009999909
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "builtin-3.json",
+        "peak_rss_kib": 120600,
+        "system_seconds": 0.33,
+        "user_seconds": 2.05,
+        "wall_seconds": 1.6947166340000308
+      }
+    ]
+  },
+  {
+    "all_pass": true,
+    "command": [
+      "source-analysis",
+      "--project",
+      "<FIXTURE_ROOT>/project-100"
+    ],
+    "file_count": 100,
+    "median_peak_rss_mib": 115.65234375,
+    "median_wall_seconds": 0.768600111000012,
+    "name": "source-100",
+    "runs": [
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "source-100-1.json",
+        "peak_rss_kib": 118668,
+        "system_seconds": 0.08,
+        "user_seconds": 1.0,
+        "wall_seconds": 0.7197864030000005
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "source-100-2.json",
+        "peak_rss_kib": 118280,
+        "system_seconds": 0.15,
+        "user_seconds": 1.09,
+        "wall_seconds": 0.8718842769999924
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "source-100-3.json",
+        "peak_rss_kib": 118428,
+        "system_seconds": 0.14,
+        "user_seconds": 1.0,
+        "wall_seconds": 0.768600111000012
+      }
+    ]
+  },
+  {
+    "all_pass": true,
+    "command": [
+      "impact",
+      "--project",
+      "<FIXTURE_ROOT>/project-100",
+      "m00000.py"
+    ],
+    "file_count": 100,
+    "median_peak_rss_mib": 115.6484375,
+    "median_wall_seconds": 0.7198575500000288,
+    "name": "impact-100",
+    "runs": [
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "impact-100-1.json",
+        "peak_rss_kib": 118412,
+        "system_seconds": 0.11,
+        "user_seconds": 1.09,
+        "wall_seconds": 0.8202526519999651
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "impact-100-2.json",
+        "peak_rss_kib": 118424,
+        "system_seconds": 0.14,
+        "user_seconds": 0.96,
+        "wall_seconds": 0.7188408689999619
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "impact-100-3.json",
+        "peak_rss_kib": 118496,
+        "system_seconds": 0.08,
+        "user_seconds": 0.99,
+        "wall_seconds": 0.7198575500000288
+      }
+    ]
+  },
+  {
+    "all_pass": true,
+    "command": [
+      "boundary-check",
+      "--project",
+      "<FIXTURE_ROOT>/project-100"
+    ],
+    "file_count": 100,
+    "median_peak_rss_mib": 115.63671875,
+    "median_wall_seconds": 0.6699216160000105,
+    "name": "boundary-100",
+    "runs": [
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "boundary-100-1.json",
+        "peak_rss_kib": 118412,
+        "system_seconds": 0.14,
+        "user_seconds": 1.02,
+        "wall_seconds": 0.7700430760000359
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "boundary-100-2.json",
+        "peak_rss_kib": 118412,
+        "system_seconds": 0.07,
+        "user_seconds": 0.94,
+        "wall_seconds": 0.6189924610000048
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "boundary-100-3.json",
+        "peak_rss_kib": 118412,
+        "system_seconds": 0.06,
+        "user_seconds": 0.97,
+        "wall_seconds": 0.6699216160000105
+      }
+    ]
+  },
+  {
+    "all_pass": true,
+    "command": [
+      "source-analysis",
+      "--project",
+      "<FIXTURE_ROOT>/project-1000"
+    ],
+    "file_count": 1000,
+    "median_peak_rss_mib": 115.890625,
+    "median_wall_seconds": 0.8193378359999883,
+    "name": "source-1000",
+    "runs": [
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "source-1000-1.json",
+        "peak_rss_kib": 118808,
+        "system_seconds": 0.1,
+        "user_seconds": 1.1,
+        "wall_seconds": 0.8667557709999869
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "source-1000-2.json",
+        "peak_rss_kib": 118412,
+        "system_seconds": 0.1,
+        "user_seconds": 1.07,
+        "wall_seconds": 0.8193378359999883
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "source-1000-3.json",
+        "peak_rss_kib": 118672,
+        "system_seconds": 0.07,
+        "user_seconds": 1.08,
+        "wall_seconds": 0.769751197000005
+      }
+    ]
+  },
+  {
+    "all_pass": true,
+    "command": [
+      "impact",
+      "--project",
+      "<FIXTURE_ROOT>/project-1000",
+      "m00000.py"
+    ],
+    "file_count": 1000,
+    "median_peak_rss_mib": 115.63671875,
+    "median_wall_seconds": 0.8198738540000363,
+    "name": "impact-1000",
+    "runs": [
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "impact-1000-1.json",
+        "peak_rss_kib": 118428,
+        "system_seconds": 0.15,
+        "user_seconds": 1.08,
+        "wall_seconds": 0.8659897720000345
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "impact-1000-2.json",
+        "peak_rss_kib": 118412,
+        "system_seconds": 0.09,
+        "user_seconds": 1.0,
+        "wall_seconds": 0.7706213760000082
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "impact-1000-3.json",
+        "peak_rss_kib": 118412,
+        "system_seconds": 0.12,
+        "user_seconds": 1.09,
+        "wall_seconds": 0.8198738540000363
+      }
+    ]
+  },
+  {
+    "all_pass": true,
+    "command": [
+      "boundary-check",
+      "--project",
+      "<FIXTURE_ROOT>/project-1000"
+    ],
+    "file_count": 1000,
+    "median_peak_rss_mib": 115.640625,
+    "median_wall_seconds": 0.7286657949999835,
+    "name": "boundary-1000",
+    "runs": [
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "boundary-1000-1.json",
+        "peak_rss_kib": 118416,
+        "system_seconds": 0.07,
+        "user_seconds": 0.95,
+        "wall_seconds": 0.7286657949999835
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "boundary-1000-2.json",
+        "peak_rss_kib": 118416,
+        "system_seconds": 0.06,
+        "user_seconds": 1.05,
+        "wall_seconds": 0.7178930869999931
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "boundary-1000-3.json",
+        "peak_rss_kib": 118424,
+        "system_seconds": 0.08,
+        "user_seconds": 1.05,
+        "wall_seconds": 0.7699494160000313
+      }
+    ]
+  },
+  {
+    "all_pass": true,
+    "command": [
+      "source-analysis",
+      "--project",
+      "<FIXTURE_ROOT>/project-10000"
+    ],
+    "file_count": 10000,
+    "median_peak_rss_mib": 135.21484375,
+    "median_wall_seconds": 1.9722999210000012,
+    "name": "source-10000",
+    "runs": [
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "source-10000-1.json",
+        "peak_rss_kib": 138464,
+        "system_seconds": 0.48,
+        "user_seconds": 1.87,
+        "wall_seconds": 1.9737376680000125
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "source-10000-2.json",
+        "peak_rss_kib": 137960,
+        "system_seconds": 0.35,
+        "user_seconds": 1.98,
+        "wall_seconds": 1.9722999210000012
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "source-10000-3.json",
+        "peak_rss_kib": 138460,
+        "system_seconds": 0.36,
+        "user_seconds": 1.93,
+        "wall_seconds": 1.921686741999963
+      }
+    ]
+  },
+  {
+    "all_pass": true,
+    "command": [
+      "impact",
+      "--project",
+      "<FIXTURE_ROOT>/project-10000",
+      "m00000.py"
+    ],
+    "file_count": 10000,
+    "median_peak_rss_mib": 127.2109375,
+    "median_wall_seconds": 1.8706458800000405,
+    "name": "impact-10000",
+    "runs": [
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "impact-10000-1.json",
+        "peak_rss_kib": 130264,
+        "system_seconds": 0.33,
+        "user_seconds": 1.8,
+        "wall_seconds": 1.7735766829999875
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "impact-10000-2.json",
+        "peak_rss_kib": 130276,
+        "system_seconds": 0.27,
+        "user_seconds": 2.0,
+        "wall_seconds": 1.9223520969999868
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "impact-10000-3.json",
+        "peak_rss_kib": 129884,
+        "system_seconds": 0.39,
+        "user_seconds": 1.86,
+        "wall_seconds": 1.8706458800000405
+      }
+    ]
+  },
+  {
+    "all_pass": true,
+    "command": [
+      "boundary-check",
+      "--project",
+      "<FIXTURE_ROOT>/project-10000"
+    ],
+    "file_count": 10000,
+    "median_peak_rss_mib": 121.26171875,
+    "median_wall_seconds": 0.8187230949999957,
+    "name": "boundary-10000",
+    "runs": [
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "boundary-10000-1.json",
+        "peak_rss_kib": 124164,
+        "system_seconds": 0.1,
+        "user_seconds": 1.05,
+        "wall_seconds": 0.7656614139999647
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "boundary-10000-2.json",
+        "peak_rss_kib": 124176,
+        "system_seconds": 0.1,
+        "user_seconds": 1.09,
+        "wall_seconds": 0.8187230949999957
+      },
+      {
+        "assertions_passed": true,
+        "exit_code": 0,
+        "log": "boundary-10000-3.json",
+        "peak_rss_kib": 124172,
+        "system_seconds": 0.1,
+        "user_seconds": 1.12,
+        "wall_seconds": 0.8697234820000403
+      }
+    ]
+  }
+]

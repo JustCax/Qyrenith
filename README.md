@@ -21,6 +21,25 @@ AUDIT → BACKUP → REALITY MAP → PLAN → ONE STEP → AGENT → BUILD → V
 
 The agent supplies domain expertise. Qyrenith supplies deterministic gates.
 
+## Performance and verification baseline
+
+Qyrenith v1.1.0 — December 8, 2026. Local Linux measurements; three repetitions per performance workload (median).
+
+| Workload | Result |
+|---|---:|
+| Static analysis — 10,000 synthetic Python files | 1.972 s |
+| Change impact — 10,000 synthetic Python files | 1.871 s |
+| Filesystem boundary inspection — 10,000 entries | 0.819 s |
+| Static analysis peak RSS — 10,000 files | 135.21 MiB |
+| Syntax classification | 100/100 correct |
+| Selected regression tests | 169/169 passed |
+| Additional correctness checks | 18/18 passed |
+| Built-in structural fixtures | 11/11 passed |
+
+[Full benchmark report, measurements and reproduction instructions](benchmark-results/v1.1.0-2026-12-08/README.md).
+
+Limited-scope synthetic baseline, not independent security certification or full release qualification. No hosted CI, complete cross-platform validation or real Minecraft build was performed. Eight built-in failure-quality records are declarative, not executed adversarial tests.
+
 ## Domain scope
 
 The core is project-neutral. The current domain registry covers:

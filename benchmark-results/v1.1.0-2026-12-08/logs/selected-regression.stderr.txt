@@ -1,0 +1,52 @@
+test_security_dimension_observes_state_report (tests.test_core_regressions.TestCoverageAndHash.test_security_dimension_observes_state_report) ... ok
+test_sha256_matches_sha256_full (tests.test_core_regressions.TestCoverageAndHash.test_sha256_matches_sha256_full) ... ok
+test_empty_issues_show_placeholder (tests.test_core_regressions.TestDeadOrFallbacks.test_empty_issues_show_placeholder) ... ok
+test_present_issues_are_listed (tests.test_core_regressions.TestDeadOrFallbacks.test_present_issues_are_listed) ... ok
+test_candidate_feature_detection_matches (tests.test_core_regressions.TestDoubleEscapedRegexes.test_candidate_feature_detection_matches) ... ok
+test_evidence_reference_confidence_high (tests.test_core_regressions.TestDoubleEscapedRegexes.test_evidence_reference_confidence_high) ... ok
+test_no_double_escaped_classes_remain (tests.test_core_regressions.TestDoubleEscapedRegexes.test_no_double_escaped_classes_remain) ... ok
+test_root_level_test_file_is_detected (tests.test_core_regressions.TestDoubleEscapedRegexes.test_root_level_test_file_is_detected) ... ok
+test_error_alias_is_catchable (tests.test_core_regressions.TestRenameResidue.test_error_alias_is_catchable) ... ok
+test_error_class_alias_is_same_class (tests.test_core_regressions.TestRenameResidue.test_error_class_alias_is_same_class) ... ok
+test_initial_state_uses_current_key (tests.test_core_regressions.TestRenameResidue.test_initial_state_uses_current_key) ... ok
+test_legacy_state_key_is_migrated (tests.test_core_regressions.TestRenameResidue.test_legacy_state_key_is_migrated) ... ok
+test_audit_java_file_count_ignores_excluded_directories (tests.test_performance.TestAuditHotPathWalk.test_audit_java_file_count_ignores_excluded_directories) ... ok
+test_iq_files_ignores_excluded_directories (tests.test_performance.TestAuditHotPathWalk.test_iq_files_ignores_excluded_directories) ... ok
+test_public_audit_ignores_excluded_directories (tests.test_performance.TestAuditHotPathWalk.test_public_audit_ignores_excluded_directories)
+A forbidden token placed inside .git must not be seen or reported. ... ok
+test_risk_scan_ignores_excluded_directories (tests.test_performance.TestAuditHotPathWalk.test_risk_scan_ignores_excluded_directories) ... ok
+test_build_style_double_fingerprint_detects_mid_run_change (tests.test_performance.TestHashCacheInvariant.test_build_style_double_fingerprint_detects_mid_run_change) ... ok
+test_fingerprint_changes_when_content_changes (tests.test_performance.TestHashCacheInvariant.test_fingerprint_changes_when_content_changes) ... ok
+test_fingerprint_changes_when_same_size_content_changes (tests.test_performance.TestHashCacheInvariant.test_fingerprint_changes_when_same_size_content_changes) ... ok
+test_does_not_scan_excluded_directories (tests.test_performance.TestPrunedWalk.test_does_not_scan_excluded_directories) ... ok
+test_source_then_project_fingerprint_hashes_each_file_once (tests.test_performance.TestPrunedWalk.test_source_then_project_fingerprint_hashes_each_file_once) ... ok
+test_yields_only_non_excluded_files (tests.test_performance.TestPrunedWalk.test_yields_only_non_excluded_files) ... ok
+test_build_reality_map_traverses_tree_once (tests.test_performance.TestSingleTreeTraversal.test_build_reality_map_traverses_tree_once) ... ok
+test_reality_map_still_reports_every_file (tests.test_performance.TestSingleTreeTraversal.test_reality_map_still_reports_every_file)
+A single walk must not drop inventory entries. ... ok
+test_explicit_features_win_over_filesystem_areas (tests.test_single_walk.TestExplicitProjectMap.test_explicit_features_win_over_filesystem_areas) ... ok
+test_filesystem_fallback_uses_injected_listing (tests.test_single_walk.TestExplicitProjectMap.test_filesystem_fallback_uses_injected_listing) ... ok
+test_reality_map_keeps_explicit_features_with_single_walk (tests.test_single_walk.TestExplicitProjectMap.test_reality_map_keeps_explicit_features_with_single_walk) ... ok
+test_control_file_alone_is_not_a_python_project (tests.test_verification_invariants.TestAdapterContamination.test_control_file_alone_is_not_a_python_project) ... ok
+test_control_file_with_readme_is_not_a_python_project (tests.test_verification_invariants.TestAdapterContamination.test_control_file_with_readme_is_not_a_python_project) ... ok
+test_genuine_python_project_is_still_detected (tests.test_verification_invariants.TestAdapterContamination.test_genuine_python_project_is_still_detected) ... ok
+test_minecraft_tree_is_not_a_python_project (tests.test_verification_invariants.TestAdapterContamination.test_minecraft_tree_is_not_a_python_project) ... ok
+test_no_adapters_and_no_execution_is_not_a_pass (tests.test_verification_invariants.TestAdapterContamination.test_no_adapters_and_no_execution_is_not_a_pass)
+Zero capability must never read as verified. ... ok
+test_python_project_detected_by_packaging_marker (tests.test_verification_invariants.TestAdapterContamination.test_python_project_detected_by_packaging_marker) ... ok
+test_python_project_detected_by_src_layout (tests.test_verification_invariants.TestAdapterContamination.test_python_project_detected_by_src_layout) ... ok
+test_every_declared_command_is_routable (tests.test_verification_invariants.TestCommandSurface.test_every_declared_command_is_routable) ... ok
+test_no_command_is_routed_twice (tests.test_verification_invariants.TestCommandSurface.test_no_command_is_routed_twice) ... ok
+test_state_path_occupied_by_a_file_fails_closed (tests.test_verification_invariants.TestFailClosedStateDirectory.test_state_path_occupied_by_a_file_fails_closed) ... ok
+test_unwritable_state_directory_fails_closed (tests.test_verification_invariants.TestFailClosedStateDirectory.test_unwritable_state_directory_fails_closed)
+An OSError while creating the state dir must become a fail-closed error. ... ok
+test_build_does_not_name_a_minecraft_script_to_a_non_minecraft_user (tests.test_verification_invariants.TestMinecraftCommandsOnNonMinecraftProject.test_build_does_not_name_a_minecraft_script_to_a_non_minecraft_user) ... ok
+test_dry_run_names_the_mismatch_and_points_at_verify (tests.test_verification_invariants.TestMinecraftCommandsOnNonMinecraftProject.test_dry_run_names_the_mismatch_and_points_at_verify) ... ok
+test_minecraft_project_still_gets_the_specific_build_error (tests.test_verification_invariants.TestMinecraftCommandsOnNonMinecraftProject.test_minecraft_project_still_gets_the_specific_build_error)
+The guard must not weaken the existing Minecraft message. ... ok
+test_port_states_the_project_shape_problem_first (tests.test_verification_invariants.TestMinecraftCommandsOnNonMinecraftProject.test_port_states_the_project_shape_problem_first) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 3.407s
+
+OK

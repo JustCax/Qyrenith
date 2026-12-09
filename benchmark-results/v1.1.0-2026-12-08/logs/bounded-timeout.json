@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "status": "BLOCKED",
+  "exit_code": -15,
+  "argv": [
+    "<PYTHON_EXECUTABLE>",
+    "-c",
+    "import time; time.sleep(3)"
+  ],
+  "output": "",
+  "output_bytes": 0,
+  "output_truncated": false,
+  "output_incomplete": false,
+  "timed_out": true,
+  "shell": false,
+  "containment": "POSIX process-group cleanup and bounded capture; not an OS sandbox. Child code retains the invoking user's OS permissions.",
+  "wall_seconds": 1.0084809499999778
+}
