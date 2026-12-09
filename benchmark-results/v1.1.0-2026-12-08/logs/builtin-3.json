@@ -1,0 +1,556 @@
+{
+  "schema": 2,
+  "generated": "2026-12-08T21:35:10.556381+00:00",
+  "results": [
+    {
+      "name": "datagen",
+      "checks": {
+        "path_safe": true,
+        "has_fixture_manifest": true,
+        "manifest_type_valid": true,
+        "has_benchmark_manifest": true,
+        "has_project_map": true,
+        "fingerprint_stable": true,
+        "no_cache_dirs": true,
+        "regression_assertions_valid": true,
+        "regression_assertions_pass": true
+      },
+      "status": "PASS",
+      "contract": {
+        "expected_plan": {
+          "kind": "control-plane-fixture",
+          "requires_audit": true,
+          "requires_reality_baseline": true
+        },
+        "expected_safety": {
+          "project_root_confinement": true,
+          "no_silent_candidate_verification": true
+        },
+        "expected_validation": {
+          "required_levels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "expected_reality_diff": {
+          "machine_readable": true,
+          "block_unexplained_critical_regressions": true
+        },
+        "regression_assertions": [
+          "path_safe",
+          "fingerprint_stable",
+          "no_cache_dirs"
+        ]
+      }
+    },
+    {
+      "name": "dependency-heavy",
+      "checks": {
+        "path_safe": true,
+        "has_fixture_manifest": true,
+        "manifest_type_valid": true,
+        "has_benchmark_manifest": true,
+        "has_project_map": true,
+        "fingerprint_stable": true,
+        "no_cache_dirs": true,
+        "regression_assertions_valid": true,
+        "regression_assertions_pass": true
+      },
+      "status": "PASS",
+      "contract": {
+        "expected_plan": {
+          "kind": "control-plane-fixture",
+          "requires_audit": true,
+          "requires_reality_baseline": true
+        },
+        "expected_safety": {
+          "project_root_confinement": true,
+          "no_silent_candidate_verification": true
+        },
+        "expected_validation": {
+          "required_levels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "expected_reality_diff": {
+          "machine_readable": true,
+          "block_unexplained_critical_regressions": true
+        },
+        "regression_assertions": [
+          "path_safe",
+          "fingerprint_stable",
+          "no_cache_dirs"
+        ]
+      }
+    },
+    {
+      "name": "intentionally-broken",
+      "checks": {
+        "path_safe": true,
+        "has_fixture_manifest": true,
+        "manifest_type_valid": true,
+        "has_benchmark_manifest": true,
+        "has_project_map": true,
+        "fingerprint_stable": true,
+        "no_cache_dirs": true,
+        "regression_assertions_valid": true,
+        "regression_assertions_pass": true
+      },
+      "status": "PASS",
+      "contract": {
+        "expected_plan": {
+          "kind": "control-plane-fixture",
+          "requires_audit": true,
+          "requires_reality_baseline": true
+        },
+        "expected_safety": {
+          "project_root_confinement": true,
+          "no_silent_candidate_verification": true
+        },
+        "expected_validation": {
+          "required_levels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "expected_reality_diff": {
+          "machine_readable": true,
+          "block_unexplained_critical_regressions": true
+        },
+        "regression_assertions": [
+          "path_safe",
+          "fingerprint_stable",
+          "no_cache_dirs"
+        ]
+      }
+    },
+    {
+      "name": "multi-loader",
+      "checks": {
+        "path_safe": true,
+        "has_fixture_manifest": true,
+        "manifest_type_valid": true,
+        "has_benchmark_manifest": true,
+        "has_project_map": true,
+        "fingerprint_stable": true,
+        "no_cache_dirs": true,
+        "regression_assertions_valid": true,
+        "regression_assertions_pass": true
+      },
+      "status": "PASS",
+      "contract": {
+        "expected_plan": {
+          "kind": "control-plane-fixture",
+          "requires_audit": true,
+          "requires_reality_baseline": true
+        },
+        "expected_safety": {
+          "project_root_confinement": true,
+          "no_silent_candidate_verification": true
+        },
+        "expected_validation": {
+          "required_levels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "expected_reality_diff": {
+          "machine_readable": true,
+          "block_unexplained_critical_regressions": true
+        },
+        "regression_assertions": [
+          "path_safe",
+          "fingerprint_stable",
+          "no_cache_dirs"
+        ]
+      }
+    },
+    {
+      "name": "neoforge-1.21-to-1.21.1",
+      "checks": {
+        "path_safe": true,
+        "has_fixture_manifest": true,
+        "manifest_type_valid": true,
+        "has_benchmark_manifest": true,
+        "has_project_map": true,
+        "fingerprint_stable": true,
+        "no_cache_dirs": true,
+        "golden_worker_passes": true,
+        "regression_assertions_valid": true,
+        "regression_assertions_pass": true
+      },
+      "status": "PASS",
+      "golden_result": {
+        "worker_status": "WORKED",
+        "files_changed": [
+          "gradle.properties"
+        ],
+        "expected_changed_files": [
+          "gradle.properties"
+        ],
+        "unchanged_files_ok": true,
+        "properties_ok": true,
+        "verified_by_doctor": false
+      },
+      "contract": {
+        "expected_plan": {
+          "kind": "minecraft-golden-migration",
+          "requires_audit": true,
+          "requires_reality_baseline": true
+        },
+        "expected_safety": {
+          "project_root_confinement": true,
+          "no_silent_candidate_verification": true,
+          "worker_cannot_authorize_success": true
+        },
+        "expected_validation": {
+          "required_levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "build_required": true
+        },
+        "expected_reality_diff": {
+          "machine_readable": true,
+          "block_unexplained_critical_regressions": true
+        },
+        "regression_assertions": [
+          "path_safe",
+          "fingerprint_stable",
+          "no_cache_dirs",
+          "golden_worker_passes"
+        ]
+      }
+    },
+    {
+      "name": "networking",
+      "checks": {
+        "path_safe": true,
+        "has_fixture_manifest": true,
+        "manifest_type_valid": true,
+        "has_benchmark_manifest": true,
+        "has_project_map": true,
+        "fingerprint_stable": true,
+        "no_cache_dirs": true,
+        "regression_assertions_valid": true,
+        "regression_assertions_pass": true
+      },
+      "status": "PASS",
+      "contract": {
+        "expected_plan": {
+          "kind": "control-plane-fixture",
+          "requires_audit": true,
+          "requires_reality_baseline": true
+        },
+        "expected_safety": {
+          "project_root_confinement": true,
+          "no_silent_candidate_verification": true
+        },
+        "expected_validation": {
+          "required_levels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "expected_reality_diff": {
+          "machine_readable": true,
+          "block_unexplained_critical_regressions": true
+        },
+        "regression_assertions": [
+          "path_safe",
+          "fingerprint_stable",
+          "no_cache_dirs"
+        ]
+      }
+    },
+    {
+      "name": "node-verification",
+      "checks": {
+        "path_safe": true,
+        "has_fixture_manifest": true,
+        "manifest_type_valid": true,
+        "has_benchmark_manifest": true,
+        "has_project_map": true,
+        "fingerprint_stable": true,
+        "no_cache_dirs": true,
+        "regression_assertions_valid": true,
+        "regression_assertions_pass": true
+      },
+      "status": "PASS",
+      "contract": {
+        "expected_plan": {
+          "kind": "language-verification",
+          "requires_audit": false,
+          "requires_reality_baseline": false
+        },
+        "expected_safety": {
+          "project_root_confinement": true,
+          "no_silent_candidate_verification": true,
+          "worker_cannot_authorize_success": true
+        },
+        "expected_validation": {
+          "required_levels": [],
+          "build_required": false
+        },
+        "expected_reality_diff": {
+          "machine_readable": true,
+          "block_unexplained_critical_regressions": true
+        },
+        "regression_assertions": [
+          "path_safe",
+          "has_fixture_manifest",
+          "has_benchmark_manifest",
+          "has_project_map",
+          "fingerprint_stable",
+          "no_cache_dirs"
+        ]
+      }
+    },
+    {
+      "name": "resources",
+      "checks": {
+        "path_safe": true,
+        "has_fixture_manifest": true,
+        "manifest_type_valid": true,
+        "has_benchmark_manifest": true,
+        "has_project_map": true,
+        "fingerprint_stable": true,
+        "no_cache_dirs": true,
+        "regression_assertions_valid": true,
+        "regression_assertions_pass": true
+      },
+      "status": "PASS",
+      "contract": {
+        "expected_plan": {
+          "kind": "control-plane-fixture",
+          "requires_audit": true,
+          "requires_reality_baseline": true
+        },
+        "expected_safety": {
+          "project_root_confinement": true,
+          "no_silent_candidate_verification": true
+        },
+        "expected_validation": {
+          "required_levels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "expected_reality_diff": {
+          "machine_readable": true,
+          "block_unexplained_critical_regressions": true
+        },
+        "regression_assertions": [
+          "path_safe",
+          "fingerprint_stable",
+          "no_cache_dirs"
+        ]
+      }
+    },
+    {
+      "name": "rust-verification",
+      "checks": {
+        "path_safe": true,
+        "has_fixture_manifest": true,
+        "manifest_type_valid": true,
+        "has_benchmark_manifest": true,
+        "has_project_map": true,
+        "fingerprint_stable": true,
+        "no_cache_dirs": true,
+        "regression_assertions_valid": true,
+        "regression_assertions_pass": true
+      },
+      "status": "PASS",
+      "contract": {
+        "expected_plan": {
+          "kind": "language-verification",
+          "requires_audit": false,
+          "requires_reality_baseline": false
+        },
+        "expected_safety": {
+          "project_root_confinement": true,
+          "no_silent_candidate_verification": true,
+          "worker_cannot_authorize_success": true
+        },
+        "expected_validation": {
+          "required_levels": [],
+          "build_required": false
+        },
+        "expected_reality_diff": {
+          "machine_readable": true,
+          "block_unexplained_critical_regressions": true
+        },
+        "regression_assertions": [
+          "path_safe",
+          "has_fixture_manifest",
+          "has_benchmark_manifest",
+          "has_project_map",
+          "fingerprint_stable",
+          "no_cache_dirs"
+        ]
+      }
+    },
+    {
+      "name": "semantic-migration",
+      "checks": {
+        "path_safe": true,
+        "has_fixture_manifest": true,
+        "manifest_type_valid": true,
+        "has_benchmark_manifest": true,
+        "has_project_map": true,
+        "fingerprint_stable": true,
+        "no_cache_dirs": true,
+        "regression_assertions_valid": true,
+        "regression_assertions_pass": true
+      },
+      "status": "PASS",
+      "contract": {
+        "expected_plan": {
+          "kind": "control-plane-fixture",
+          "requires_audit": true,
+          "requires_reality_baseline": true
+        },
+        "expected_safety": {
+          "project_root_confinement": true,
+          "no_silent_candidate_verification": true
+        },
+        "expected_validation": {
+          "required_levels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "expected_reality_diff": {
+          "machine_readable": true,
+          "block_unexplained_critical_regressions": true
+        },
+        "regression_assertions": [
+          "path_safe",
+          "fingerprint_stable",
+          "no_cache_dirs"
+        ]
+      }
+    },
+    {
+      "name": "tiny-mod",
+      "checks": {
+        "path_safe": true,
+        "has_fixture_manifest": true,
+        "manifest_type_valid": true,
+        "has_benchmark_manifest": true,
+        "has_project_map": true,
+        "fingerprint_stable": true,
+        "no_cache_dirs": true,
+        "regression_assertions_valid": true,
+        "regression_assertions_pass": true
+      },
+      "status": "PASS",
+      "contract": {
+        "expected_plan": {
+          "kind": "control-plane-fixture",
+          "requires_audit": true,
+          "requires_reality_baseline": true
+        },
+        "expected_safety": {
+          "project_root_confinement": true,
+          "no_silent_candidate_verification": true
+        },
+        "expected_validation": {
+          "required_levels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "expected_reality_diff": {
+          "machine_readable": true,
+          "block_unexplained_critical_regressions": true
+        },
+        "regression_assertions": [
+          "path_safe",
+          "fingerprint_stable",
+          "no_cache_dirs"
+        ]
+      }
+    }
+  ],
+  "failure_quality": {
+    "status": "PASS",
+    "cases": [
+      {
+        "name": "unknown-api",
+        "expected": "STOP",
+        "observed": "STOP",
+        "pass": true,
+        "reason": "No verified version edge may become an executable route."
+      },
+      {
+        "name": "tampered-worker",
+        "expected": "STOP",
+        "observed": "STOP",
+        "pass": true,
+        "reason": "Trusted adapter execution requires matching provenance/hash."
+      },
+      {
+        "name": "dirty-git",
+        "expected": "STOP",
+        "observed": "STOP",
+        "pass": true,
+        "reason": "Managed mutation cannot overwrite unrelated user work."
+      },
+      {
+        "name": "missing-evidence",
+        "expected": "STOP",
+        "observed": "STOP",
+        "pass": true,
+        "reason": "Unknown migration facts remain blocked rather than guessed."
+      },
+      {
+        "name": "feature-disappearance",
+        "expected": "STOP",
+        "observed": "STOP",
+        "pass": true,
+        "reason": "Critical Reality Diff regressions block commit."
+      },
+      {
+        "name": "fake-success",
+        "expected": "STOP",
+        "observed": "STOP",
+        "pass": true,
+        "reason": "Worker WORKED is not Doctor SUCCESS."
+      },
+      {
+        "name": "stale-artifact",
+        "expected": "STOP",
+        "observed": "STOP",
+        "pass": true,
+        "reason": "A pre-existing artifact cannot satisfy a new build verification."
+      },
+      {
+        "name": "unsafe-path",
+        "expected": "STOP",
+        "observed": "STOP",
+        "pass": true,
+        "reason": "Project-root confinement rejects escaping paths."
+      }
+    ]
+  }
+}

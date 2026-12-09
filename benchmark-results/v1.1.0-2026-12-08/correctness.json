@@ -1,0 +1,146 @@
+[
+  {
+    "expected": {
+      "FN": 0,
+      "FP": 0,
+      "TN": 50,
+      "TP": 50,
+      "status": "FAIL"
+    },
+    "name": "syntax-classification-100",
+    "observed": {
+      "FN": 0,
+      "FP": 0,
+      "TN": 50,
+      "TP": 50,
+      "status": "FAIL"
+    },
+    "pass": true
+  },
+  {
+    "expected": "PASS",
+    "name": "clean-source",
+    "observed": "PASS",
+    "pass": true
+  },
+  {
+    "expected": [
+      "b.py",
+      "c.py"
+    ],
+    "name": "transitive-impact",
+    "observed": [
+      "b.py",
+      "c.py"
+    ],
+    "pass": true
+  },
+  {
+    "expected": "UNKNOWN",
+    "name": "missing-changed-file",
+    "observed": "UNKNOWN",
+    "pass": true
+  },
+  {
+    "expected": "UNKNOWN",
+    "name": "parent-traversal-input",
+    "observed": "UNKNOWN",
+    "pass": true
+  },
+  {
+    "expected": "BLOCKED",
+    "name": "source-file-limit",
+    "observed": "BLOCKED",
+    "pass": true
+  },
+  {
+    "expected": "BLOCKED",
+    "name": "boundary-entry-limit",
+    "observed": "BLOCKED",
+    "pass": true
+  },
+  {
+    "expected": [
+      "a.py"
+    ],
+    "name": "baseline-syntax-regression",
+    "observed": [
+      "a.py"
+    ],
+    "pass": true
+  },
+  {
+    "expected": "UNKNOWN",
+    "name": "empty-inventory",
+    "observed": "UNKNOWN",
+    "pass": true
+  },
+  {
+    "expected": [
+      "REVIEW_REQUIRED",
+      "FS001"
+    ],
+    "name": "external-symlink",
+    "observed": [
+      "REVIEW_REQUIRED",
+      "FS001"
+    ],
+    "pass": true
+  },
+  {
+    "expected": "BLOCKED",
+    "name": "source-symlink",
+    "observed": "BLOCKED",
+    "pass": true
+  },
+  {
+    "expected": [
+      "PASS",
+      false,
+      false
+    ],
+    "name": "static-analysis-does-not-execute",
+    "observed": [
+      "PASS",
+      false,
+      false
+    ],
+    "pass": true
+  },
+  {
+    "expected": "PASS",
+    "name": "bounded-success",
+    "observed": "PASS",
+    "pass": true
+  },
+  {
+    "expected": "FAIL",
+    "name": "bounded-nonzero",
+    "observed": "FAIL",
+    "pass": true
+  },
+  {
+    "name": "bounded-timeout",
+    "expected": "BLOCKED",
+    "observed": "BLOCKED",
+    "pass": true
+  },
+  {
+    "name": "bounded-output-limit",
+    "expected": "BLOCKED",
+    "observed": "BLOCKED",
+    "pass": true
+  },
+  {
+    "name": "bounded-stdin-closed",
+    "expected": "PASS",
+    "observed": "PASS",
+    "pass": true
+  },
+  {
+    "name": "environment-allowlist",
+    "expected": "REJECTED",
+    "observed": "REJECTED",
+    "pass": true
+  }
+]

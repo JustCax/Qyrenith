@@ -24,8 +24,7 @@ mandatory gates in a real migration.
 
 ## Failure-quality / adversarial benchmarks
 
-The benchmark gate also checks that unsafe states fail closed. The required
-adversarial cases include:
+The v1.1.0 failure-quality report lists these intended fail-closed cases:
 
 - unknown API / missing verified route
 - tampered trusted worker
@@ -36,11 +35,12 @@ adversarial cases include:
 - stale build artifact
 - unsafe path / project-root escape
 
-These cases are deterministic assertions about the controller's safety
-behavior, not claims that a worker can never fail.
+In v1.1.0 these eight records use fixed expected and observed STOP values.
+They are declarative expectations, not executed adversarial scenarios. Do not
+treat their reported PASS as runtime security evidence.
 
-`python qyrenith.py failure-quality` runs the focused safety cases.
-`python qyrenith.py benchmark` includes them in the complete benchmark result.
+`python qyrenith.py failure-quality` emits the records.
+`python qyrenith.py benchmark` includes them alongside the structural fixtures.
 
 ## Deterministic replay
 
@@ -49,3 +49,7 @@ plan-context fingerprint. It also recomputes the current decision context from
 live audit, version-graph, dependency-lock, and adapter-trust inputs. If the
 live context differs, replay is blocked rather than silently continuing from a
 stale plan.
+
+## Measured performance baseline
+
+See the [December 8, 2026 v1.1.0 local baseline](benchmark-results/v1.1.0-2026-12-08/README.md) for timings, peak RSS, correctness checks, provenance, and reproduction instructions.

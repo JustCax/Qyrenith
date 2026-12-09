@@ -1,0 +1,1 @@
+Recovery tests: PASS (interruption, backup tamper, baseline/backup mismatch, malformed state)
